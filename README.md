@@ -76,7 +76,7 @@ Several tools that I used:
 * Greyhawk captain (A philippine digital forensics tool)
 
 🤳 Connect with me:</h2>
- linkedin.com/in/abiodun-adeoye-maya-a7b0a7166
+ www.linkedin.com/in/abiodun-adeoye-maya-a7b0a7166
 
 Thank you for your time. 
 I'd welcome the chance to connect! Feel free to reach out.
