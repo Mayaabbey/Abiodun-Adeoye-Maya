@@ -69,7 +69,7 @@ Several tools that I used:
 * •Volatility
 * Magnet Ram capture
 * MagnetRESPONSE
-* Eric Zimmerman's Tools
+* Eric Zimmerman's Tools for Windows
 * JERA 5.O (A philippine digital forensics tool)
 * Hawk eye -Ai (A philippine digital forensics tool)
 * Forensics Suite (A philippine digital forensics tool)
