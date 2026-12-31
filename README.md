@@ -11,7 +11,7 @@ Digital Forensics and Cybersecurity professional with hands-on experience conduc
 * Greyhawk Digital Forensic Investigator https://drive.google.com/file/d/1gVqwFFvaiAevmDQho26THtBq-2H8w_Km/view?usp=sharing
 * Cyber5w-Introduction To Digital Forensic - https://academy.cyber5w.com/certificates/zcjn80pefh
 * Securis Academy-DIGITAL FORENSICS FUNDAMENTALS https://securisacademy.com/tutor-certificate-3?cert_hash=ee1b5864c1f4b511
-* eSecurity Institute-Certified Computer Forensics Analyst (CCFA)⁠ https://app.esecurityinstitute.com/certificates/q20dii63gr
+* eSecurity Institute-Certified Computer Forensics Analyst (CCFA)⁠ https://drive.google.com/file/d/1OyFwHTRLlmK8dp6VX8BC7uTlPGOx4kPf/view?usp=sharing
 * United Nations Office On Drugs And Crime- Cybercrime⁠ - https://elearningunodc.org/pluginfile.php/1/tool_certificate/issues/1790690462/8616282786AM.pdf
 * Greyhawk Certified Digital Forensics Practitioner - https://drive.google.com/file/d/1R2yo_WH-IG9CWpegYuKwNVaqrqj--22E/view?usp=sharing
   
