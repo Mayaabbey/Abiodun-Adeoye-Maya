@@ -45,9 +45,9 @@ Digital Forensics and Cybersecurity professional with hands-on experience conduc
 Leadership | Growth and operation management
 
 ### Professional Experience/Volunteering:
-* Digital Forensic Analyst Intern, Hybrid Security Consults (HSC) 2026
-* Digital Forensic And Incident response (DFIR) (Volunteer) 2026
-* Ethical hacking and Digital forensic Intern, 2025
+* Digital Forensic Analyst Intern - Hybrid Security Consults (HSC) 2026
+* Digital Forensic And Incident response (DFIR) (Volunteer) - Greyhawk Forensic And Cybersecurity 2026
+* Ethical hacking and Digital forensic Intern - International cybersecurity and digital forensic academy (ICDFA) 2025
 * Cybersecurity Trainee, National Information Technology Development Agency (NITDA) 3MTT Program 2023
   
 
